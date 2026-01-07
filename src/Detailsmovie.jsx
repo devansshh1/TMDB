@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { useNavigate, useParams, Link, Outlet, useLocation } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 
-import { MovieAction } from "./Actions/movieAction.jsx";
+import { MovieAction } from "./Actions/MovieAction.jsx";
 import { FaArrowLeft, FaExternalLinkAlt } from "react-icons/fa";
 import { FaWikipediaW } from "react-icons/fa6";
 import { removepeople } from "./Reducers/Peopleslice.jsx";
